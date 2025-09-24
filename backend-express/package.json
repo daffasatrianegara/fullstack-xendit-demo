@@ -1,0 +1,25 @@
+{
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon ./src/index.js",
+    "start": "node ./src/index.js",
+    "format": "prettier --write \"**/*.{js,json,html}\"",
+    "migrate-up": "node ./src/utils/db-migrate-up.js",
+    "migrate-up-seed": "node ./src/utils/db-migrate-up.js && node ./src/utils/db-migrate-seed.js",
+    "migrate-down": "node ./src/utils/db-migrate-down.js",
+    "seed": "node ./src/utils/db-migrate-seed.js"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "mysql2": "^3.15.0",
+    "prettier": "^3.6.2",
+    "sequelize": "^6.37.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
