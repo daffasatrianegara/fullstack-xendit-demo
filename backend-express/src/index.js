@@ -1,5 +1,5 @@
 const app = require("./server");
-const { db, BaseUrl } = require("./conf");
+const { db, baseUrl } = require("./conf");
 
 const startServer = async () => {
   try {
@@ -7,7 +7,7 @@ const startServer = async () => {
     console.log("Database connected successfully");
 
     app.listen(port, () => {
-      console.log(`Server running at ${BaseUrl}`);
+      console.log(`Server running at ${baseUrl}`);
     });
   } catch (error) {
     console.error("Unable to connect to the database:", error.message);

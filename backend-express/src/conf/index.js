@@ -14,11 +14,11 @@ const db = new Sequelize({
 
 const portApp = parseInt(process.env.PORT_APP);
 const apiPath = String(process.env.API_PATH);
-const BaseUrl = String(process.env.BASE_URL);
+const baseUrl = String(process.env.BASE_URL);
 
 module.exports = {
   db,
   portApp,
   apiPath,
-  BaseUrl,
+  baseUrl,
 };
